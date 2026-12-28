@@ -248,7 +248,7 @@ Base URL: `http://localhost:5000/api`
 
 ---
 
-## Screenshots 
+## 🖼️ Screenshots 
 
 <img width="1337" height="566" alt="Screenshot 2026-12-26 145928" src="https://github.com/user-attachments/assets/84dfb798-5fb2-4f86-a82e-66a1c310c48e" />
 <img width="1341" height="805" alt="Screenshot 2026-12-26 145955" src="https://github.com/user-attachments/assets/5fc2d62f-7e65-41a7-9cac-6d3aad0e23f8" />
